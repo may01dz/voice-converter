@@ -1,0 +1,5 @@
+{
+  "name": "ProfVoice Converter (محول صوت الأستاذ)",
+  "description": "A tool to convert academic lectures (Audio or PDF) to professional voices by extracting text and generating high-quality speech.",
+  "requestFramePermissions": []
+}
